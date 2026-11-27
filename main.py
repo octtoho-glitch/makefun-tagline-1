@@ -9,6 +9,7 @@ deterministic: the same bytes on every run.
 
 import os
 
+# Tagline: three short beats — bounty, build, payout — in 51 characters.
 TEXT = "Give your agent a bounty. Watch it build. Get paid."
 
 
